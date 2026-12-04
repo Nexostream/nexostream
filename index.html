@@ -257,9 +257,9 @@
     </header>
 
     <section class="hero">
-        <p class="kicker">Negocios Digitales</p>
+        <p class="kicker">TODO LO QUE NECESITAS</p>
         <h1>Inicia tu negocio de<br><span>streaming</span> hoy.</h1>
-        <p>Herramientas digitales premium para consumir, revender y generar ingresos por internet.</p>
+        <p>Herramientas con las que puedes generar dinero.</p>
         <div class="hero-tags">
             <span>🎬 Streaming</span><span>🤖 CURSOS DE TODO INTERNET</span><span>🎨 Canva Pro</span><span>📚 Métodos VIP</span>
         </div>
@@ -292,7 +292,7 @@
                         <p style="font-weight: 400; color: white; margin-bottom: 20px;">No necesitas experiencia previa. Es un panel automatizado.</p>
                         <h4 style="color:var(--primary); font-size:0.9rem; margin-bottom:12px; text-transform: uppercase; letter-spacing: 1px;">Pilares del panel:</h4>
                         <ul>
-                            <li><span style="color: var(--primary);">✓</span> <div><strong style="color: white; font-weight: 400;">Recargas Automáticas:</strong> Haz tus recargas en USDT mediante Binance (desde $1.5), o de tu billetera cripto y tú vende en tu moneda local.</div></li>
+                            <li><span style="color: var(--primary);">✓</span> <div><strong style="color: white; font-weight: 400;">Recargas Automáticas:</strong> Haz tus recargas en USDT mediante Binance (desde $1), o de tu billetera cripto y tú vende en tu moneda local.</div></li>
                             <li><span style="color: var(--primary);">✓</span> <div><strong style="color: white; font-weight: 400;">Respaldo Total del panel:</strong> Cada servicio cuenta con garantía, soporte técnico y reembolsos al panel. Significa que no tendrás problemas con las cuentas que adquieras.</div></li>
                         </ul>
                     </div>
@@ -308,58 +308,194 @@
 
                 <div class="aviso-inversion">
                     <h4 class="aviso-title">ATENCIÓN</h4>
-                    <p style="margin: 0;">Para ingresar al panel streaming y acceder a los precios de fábrica, <strong>el panel se activa con un único pago</strong>. No hay mensualidades obligatorias.</p>
+                    <p style="margin: 0;">Para ingresar al panel streaming y acceder a los precios de fábrica, <strong>el panel se activa con un único pago</strong>. cubre tu garantia en todas las compras.</p>
                 </div>
 
-                <div class="precios-grid">
-                    <!-- PACK ESTÁNDAR -->
-                    <div class="pack-card" style="border-color: rgba(255,255,255,0.1);">
-                        <h3>Pack Estándar</h3>
-                        <div class="precio">$7.99 <span>USD</span></div>
-                        <details class="pack-details">
-                            <summary class="pack-summary">Ver beneficios incluidos</summary>
-                            <div class="pack-content">
-                                <ul class="lista-beneficios">
-                                    <li><span style="color: var(--primary);">✦</span> <div>Activación de Panel Streaming.</div></li>
-                                    <li><span style="color: var(--primary);">✦</span> <div><strong>Poder de Afiliación.</strong></div></li>
-                                    <li><span style="color: var(--primary);">✦</span> <div>Acceso a Panel de Seguidores y Redes Sociales.</div></li>
-                                    <li><span style="color: var(--primary);">✦</span> <div>Publicidad streaming.</div></li>
-                                    <li><span style="color: var(--primary);">✦</span> <div>Acceso a Canva Pro Edu.</div></li>
-                                    <li><span style="color: var(--primary);">✦</span> <div>Panel de Gestión: Administra clientes, cuentas, ventas y vencimientos desde PC o celular.</div></li>
-                                    <li><span style="color: var(--primary);">✦</span> <div>Catálogo Web Profesional: tu propio catálogo con nombre, logo, precios y contacto por WhatsApp.</div></li>
-                                    <li><span style="color: var(--primary);">✦</span> <div>Capacitación paso a paso.</div></li>
-                                    <li><span style="color: var(--primary);">✦</span> <div>Excel de ventas.</div></li> 
-                                    <li><span style="color: var(--primary);">✦</span> <div>APK Xuper Hidra.</div></li>
-                                    <li style="margin-top:15px; border-top: 1px solid rgba(255,255,255,0.05); padding-top:15px;">
-                                        <span>🎁</span> <div><strong style="color: white; font-weight: 400;">REGALO:</strong> <a href="#seccion-bots" style="color: #7dd3fc; text-decoration: underline;">+14 Proveedores & Bots Telegram.</a></div>
-                                    </li>
-                                </ul>
-                            </div>
-                        </details>
-                        <a href="https://wa.me/593991296279?text=Hola,%20quiero%20el%20Pack%20Estándar%20de%20$7.99" class="btn-comprar outline" target="_blank">Activar Estándar</a>
-                    </div>
+<!-- INTERRUPTOR DE CONTROL PARA PACK SUPER VIP (ON / OFF) -->
+<div style="display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-bottom: 18px;">
+    <span style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.6); font-weight: 700;">
+        Pack Super VIP:
+    </span>
+    <button
+        type="button"
+        id="btn-toggle-supervip"
+        onclick="toggleSuperVip()"
+        style="padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(240, 0, 22, 0.5); background: rgba(240, 0, 22, 0.15); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 1px; cursor: pointer; transition: all 0.25s ease;"
+    >
+        ● ON (VISIBLE)
+    </button>
+</div>
 
-                    <!-- PACK PREMIUM VIP -->
-                    <div class="pack-card vip">
-                        <div class="badge badge-oro">MÁS RENTABLE</div>
-                        <h3 style="color: var(--accent);">Pack Premium VIP</h3>
-                        <div class="precio" style="color: var(--accent);">$17.00 <span>USD</span></div>
-                        <details class="pack-details" style="border-color: rgba(245, 158, 11, 0.2);">
-                            <summary class="pack-summary vip-text">Ver todos los beneficios VIP</summary>
-                            <div class="pack-content">
-                                <ul class="lista-beneficios">
-                                    <li><span style="color: var(--accent);">👑</span> <div><strong style="color: white; font-weight: 400;">INCLUYE TODO EL PACK ESTÁNDAR +</strong></div></li>
-                                    <li><span style="color: var(--accent);">👑</span> <div><strong>2do Panel Streaming</strong> para más stock.</div></li>
-                                    <li><span style="color: var(--accent);">👑</span> <div><a href="#seccion-metodos" style="color: #d8b4fe; text-decoration: underline;">Grupos de Métodos Streaming</a> para aprender a sacar cuentas.</div></li>
-                                    <li><span style="color: var(--accent);">👑</span> <div><a href="#seccion-videojuegos" style="color: #f472b6; text-decoration: underline;">Curso Profesional Negocio VideoJuegos Digitales</a>.</div></li>
-                                    <li><span style="color: var(--accent);">👑</span> <div><strong>Curso de Facebook Ads</strong> enfocado en vender Streaming.</div></li>
-                                    <li><span style="color: var(--accent);">👑</span> <div>Panel / Bot de <strong>Números Virtuales</strong>.</div></li>
-                                    <li><span style="color: var(--accent);">👑</span> <div>Grupo exclusivo de <strong>APKs VIP</strong>.</div></li>
-                                </ul>
-                            </div>
-                        </details>
-                        <a href="https://wa.me/593991296279?text=Hola,%20quiero%20el%20Pack%20Premium%20VIP%20de%20$17.00" class="btn-comprar oro" target="_blank">Adquirir Premium VIP</a>
-                    </div>
+<div class="precios-grid" id="grid-packs-precios">
+
+    <!-- 1. PACK BÁSICO -->
+    <div class="pack-card" style="border-color: rgba(255,255,255,0.08);">
+        <h3>Pack Básico</h3>
+        <div class="precio">$4.99 <span>USD</span></div>
+        <details class="pack-details">
+            <summary class="pack-summary">Ver beneficios incluidos</summary>
+            <div class="pack-content">
+                <ul class="lista-beneficios">
+                    <li><span style="color: var(--primary);">✦</span> <div>Activación de Panel Streaming Básico.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Acceso a catálogos y precios mayoristas.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Guía rápida de inicio y primeras ventas.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Soporte técnico vía WhatsApp.</div></li>
+                </ul>
+            </div>
+        </details>
+        <a href="https://wa.me/593991296279?text=Hola,%20quiero%20el%20Pack%20Básico%20de%20$4.99" class="btn-comprar outline" target="_blank">Activar Básico</a>
+    </div>
+
+    <!-- 2. PACK ESTÁNDAR -->
+    <div class="pack-card" style="border-color: rgba(255,255,255,0.1);">
+        <h3>Pack Estándar</h3>
+        <div class="precio">$7.99 <span>USD</span></div>
+        <details class="pack-details">
+            <summary class="pack-summary">Ver beneficios incluidos</summary>
+            <div class="pack-content">
+                <ul class="lista-beneficios">
+                    <li><span style="color: var(--primary);">✦</span> <div>Activación de Panel Streaming.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div><strong>Poder de Afiliación.</strong></div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Acceso a Panel de Seguidores y Redes Sociales.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Publicidad streaming.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Acceso a Canva Pro Edu.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Panel de Gestión: Administra clientes, cuentas, ventas y vencimientos desde PC o celular.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Catálogo Web Profesional: tu propio catálogo con nombre, logo, precios y contacto por WhatsApp.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Capacitación paso a paso.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Excel de ventas.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>APK Xuper Hidra.</div></li>
+                    <li style="margin-top:15px; border-top: 1px solid rgba(255,255,255,0.05); padding-top:15px;">
+                        <span>🎁</span> <div><strong style="color: white; font-weight: 400;">REGALO:</strong> <a href="#seccion-bots" style="color: #7dd3fc; text-decoration: underline;">+14 Proveedores & Bots Telegram.</a></div>
+                    </li>
+                </ul>
+            </div>
+        </details>
+        <a href="https://wa.me/593991296279?text=Hola,%20quiero%20el%20Pack%20Estándar%20de%20$7.99" class="btn-comprar outline" target="_blank">Activar Estándar</a>
+    </div>
+
+    <!-- 3. PACK PREMIUM VIP -->
+    <div class="pack-card vip">
+        <div class="badge badge-oro">SOLO POR DICIEMBRE</div>
+        <h3 style="color: var(--accent);">Pack Premium VIP</h3>
+        <div class="precio" style="color: var(--accent);">$17.00 <span>USD</span></div>
+        <details class="pack-details" style="border-color: rgba(245, 158, 11, 0.25);">
+            <summary class="pack-summary vip-text">Ver todos los beneficios VIP</summary>
+            <div class="pack-content">
+                <ul class="lista-beneficios">
+                    <!-- BENEFICIOS EXCLUSIVOS PREMIUM VIP -->
+                    <li><span style="color: var(--accent);">👑</span> <div><strong>2do Panel Streaming</strong> para más stock.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div><a href="#seccion-metodos" style="color: #d8b4fe; text-decoration: underline;">Grupos de Métodos Streaming</a> para aprender a sacar cuentas.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div><a href="#seccion-videojuegos" style="color: #f472b6; text-decoration: underline;">Curso Profesional Negocio VideoJuegos Digitales</a>.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div><strong>Curso de Facebook Ads</strong> enfocado en vender Streaming.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div>Panel / Bot de <strong>Números Virtuales</strong>.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div>Grupo exclusivo de <strong>APKs VIP</strong>.</div></li>
+
+                    <!-- BENEFICIOS DEL PACK ESTÁNDAR INCLUIDOS DEBAJO -->
+                    <li style="margin-top:14px; border-top: 1px solid rgba(245, 158, 11, 0.2); padding-top:14px;">
+                        <span style="color: var(--accent);">✦</span> <div><strong style="color: var(--accent);">ADEMÁS INCLUYE TODO EL PACK ESTÁNDAR:</strong></div>
+                    </li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Activación de Panel Streaming.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div><strong>Poder de Afiliación.</strong></div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Acceso a Panel de Seguidores y Redes Sociales.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Publicidad streaming.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Acceso a Canva Pro Edu.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Panel de Gestión: Administra clientes, cuentas, ventas y vencimientos desde PC o celular.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Catálogo Web Profesional: tu propio catálogo con nombre, logo, precios y contacto por WhatsApp.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Capacitación paso a paso.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Excel de ventas.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>APK Xuper Hidra.</div></li>
+                    <li style="margin-top:12px; border-top: 1px solid rgba(255,255,255,0.05); padding-top:12px;">
+                        <span>🎁</span> <div><strong style="color: white; font-weight: 400;">REGALO:</strong> <a href="#seccion-bots" style="color: #7dd3fc; text-decoration: underline;">+14 Proveedores & Bots Telegram.</a></div>
+                    </li>
+                </ul>
+            </div>
+        </details>
+        <a href="https://wa.me/593991296279?text=Hola,%20quiero%20el%20Pack%20Premium%20VIP%20de%20$17.00" class="btn-comprar oro" target="_blank">Adquirir Premium VIP</a>
+    </div>
+
+    <!-- 4. PACK SUPER VIP (CON CONTROL ON / OFF) -->
+    <div id="card-super-vip" class="pack-card vip" style="border: 2px solid #F00016; box-shadow: 0 0 30px rgba(240, 0, 22, 0.22); background: linear-gradient(180deg, rgba(240, 0, 22, 0.08) 0%, rgba(15, 15, 20, 0.95) 100%);">
+        <div class="badge" style="background: linear-gradient(135deg, #F00016, #ff3b4e); color: #fff; font-weight: 900;">⚡ EDICIÓN LIMITADA</div>
+        <h3 style="color: #ff3b4e;">Pack SUPER VIP</h3>
+        <div class="precio" style="color: #ffffff;">$29.00 <span>USD</span></div>
+        <details class="pack-details" style="border-color: rgba(240, 0, 22, 0.3);">
+            <summary class="pack-summary" style="color: #ff6b7a;">Ver todos los beneficios SUPER VIP</summary>
+            <div class="pack-content">
+                <ul class="lista-beneficios">
+                    <!-- BENEFICIOS EXCLUSIVOS SUPER VIP (AQUÍ AGREGAS LOS TUYOS) -->
+                    <li><span style="color: #ff3b4e;">⚡</span> <div><strong>3er Panel Streaming Mayorista</strong> con tarifas preferenciales.</div></li>
+                    <li><span style="color: #ff3b4e;">⚡</span> <div><strong>Mentoría Privada 1 a 1</strong> para escalar tu negocio digital.</div></li>
+                    <li><span style="color: #ff3b4e;">⚡</span> <div><strong>Pack de Automatización y Bots</strong> listos para responder en WhatsApp.</div></li>
+                    <li><span style="color: #ff3b4e;">⚡</span> <div><strong>Acceso anticipado</strong> a nuevos métodos y proveedores exclusivos.</div></li>
+
+                    <!-- BENEFICIOS DEL PACK PREMIUM VIP INCLUIDOS DEBAJO -->
+                    <li style="margin-top:14px; border-top: 1px solid rgba(240, 0, 22, 0.25); padding-top:14px;">
+                        <span style="color: var(--accent);">👑</span> <div><strong style="color: var(--accent);">INCLUYE TODO EL PACK PREMIUM VIP:</strong></div>
+                    </li>
+                    <li><span style="color: var(--accent);">👑</span> <div><strong>2do Panel Streaming</strong> para más stock.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div><a href="#seccion-metodos" style="color: #d8b4fe; text-decoration: underline;">Grupos de Métodos Streaming</a> para aprender a sacar cuentas.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div><a href="#seccion-videojuegos" style="color: #f472b6; text-decoration: underline;">Curso Profesional Negocio VideoJuegos Digitales</a>.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div><strong>Curso de Facebook Ads</strong> enfocado en vender Streaming.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div>Panel / Bot de <strong>Números Virtuales</strong>.</div></li>
+                    <li><span style="color: var(--accent);">👑</span> <div>Grupo exclusivo de <strong>APKs VIP</strong>.</div></li>
+
+                    <!-- BENEFICIOS DEL PACK ESTÁNDAR INCLUIDOS DEBAJO -->
+                    <li style="margin-top:14px; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top:14px;">
+                        <span style="color: var(--primary);">✦</span> <div><strong style="color: white;">ADEMÁS INCLUYE TODO EL PACK ESTÁNDAR:</strong></div>
+                    </li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Activación de Panel Streaming.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div><strong>Poder de Afiliación.</strong></div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Acceso a Panel de Seguidores y Redes Sociales.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Publicidad streaming.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Acceso a Canva Pro Edu.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Panel de Gestión: Administra clientes, cuentas, ventas y vencimientos desde PC o celular.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Catálogo Web Profesional: tu propio catálogo con nombre, logo, precios y contacto por WhatsApp.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Capacitación paso a paso.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>Excel de ventas.</div></li>
+                    <li><span style="color: var(--primary);">✦</span> <div>APK Xuper Hidra.</div></li>
+                    <li style="margin-top:12px; border-top: 1px solid rgba(255,255,255,0.05); padding-top:12px;">
+                        <span>🎁</span> <div><strong style="color: white; font-weight: 400;">REGALO:</strong> <a href="#seccion-bots" style="color: #7dd3fc; text-decoration: underline;">+14 Proveedores & Bots Telegram.</a></div>
+                    </li>
+                </ul>
+            </div>
+        </details>
+        <a href="https://wa.me/593991296279?text=Hola,%20quiero%20el%20Pack%20SUPER%20VIP%20de%20$29.00" class="btn-comprar" style="background: linear-gradient(135deg, #F00016, #ff3b4e); color: #fff; border: none;" target="_blank">Adquirir SUPER VIP</a>
+    </div>
+
+</div>
+
+<script>
+    // Cambia a "false" si quieres que el Pack SUPER VIP empiece oculto (OFF) al cargar la web
+    let superVipVisible = true;
+
+    function applySuperVipState() {
+        const card = document.getElementById('card-super-vip');
+        const btn = document.getElementById('btn-toggle-supervip');
+        if (!card || !btn) return;
+
+        if (superVipVisible) {
+            card.style.display = '';
+            btn.textContent = '● ON (VISIBLE)';
+            btn.style.background = 'rgba(240, 0, 22, 0.18)';
+            btn.style.borderColor = 'rgba(240, 0, 22, 0.6)';
+            btn.style.color = '#ffffff';
+        } else {
+            card.style.display = 'none';
+            btn.textContent = '○ OFF (OCULTO)';
+            btn.style.background = 'rgba(255, 255, 255, 0.05)';
+            btn.style.borderColor = 'rgba(255, 255, 255, 0.15)';
+            btn.style.color = 'rgba(255, 255, 255, 0.55)';
+        }
+    }
+
+    function toggleSuperVip() {
+        superVipVisible = !superVipVisible;
+        applySuperVipState();
+    }
+
+    // Aplicar estado inicial al cargar
+    applySuperVipState();
+</script>
 
                 </div>
             </div>
